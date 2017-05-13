@@ -1,1 +1,1 @@
-This is a custom footer and I have no idea why I made it. ¯\_(ツ)_/¯
+This is a custom footer and I have no idea why I made it. ¯\\_(ツ)_/¯
