@@ -1,0 +1,1 @@
+If you badly need this piece of documentation, feel free to hurry me through e-mail or whatever other mean of communication there is.
