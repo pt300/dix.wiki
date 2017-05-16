@@ -17,6 +17,7 @@ All views have common functionality that is extended. For use of particular view
 * **Created** using function provided by the view's module.
 * **Destroyed** using `destroy_view(view_t*)`. View's cleanup logic will be called internally and unless dev fucked up, it should do the job.
 * **Moved around** either in absolute or relative to current position manner. For that you have `view_set_pos(view_t*,UINT,UINT)` and `view_set_pos_relative(view_t*,int,int)` functions.
+* **Resized** using `view_set_size(view_t*,UINT,UINT)`.
 * **Rendered** if it's attached to screen or one of it's parents. Use `render(view_t*)` to do just that. Argument can either be a `SCREEN` or pointer to a view. In first case view only provided view will be rendered. In other one everything that is on the screen will be rendered.
 
 For creating own modules/views refer to wiki page that does not yet exist. 
